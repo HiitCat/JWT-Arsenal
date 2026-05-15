@@ -1,0 +1,66 @@
+.wrapper {
+  position: relative;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  transition: border-color 0.15s;
+}
+
+.wrapper:focus-within {
+  border-color: var(--accent);
+}
+
+.wrapper.error {
+  border-color: var(--danger);
+}
+
+.wrapper:hover .floatBtn {
+  opacity: 1;
+}
+
+/* In-flow: détermine la hauteur du wrapper */
+.colorLayer {
+  padding: 10px 12px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  line-height: 1.7;
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow-wrap: break-word;
+  pointer-events: none;
+  user-select: none;
+  border-radius: 6px;
+  visibility: visible;
+}
+
+/* Overlay absolu par-dessus le colorLayer */
+.textarea {
+  padding: 10px 12px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  line-height: 1.7;
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow-wrap: break-word;
+  position: absolute;
+  inset: 0;
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  resize: none;
+  outline: none;
+  overflow: hidden;
+}
+
+.floatBtn {
+  composes: floatCopyBtn from "@/styles/shared.module.css";
+  opacity: 0;
+  top: 6px;
+  right: 6px;
+  width: 24px;
+  height: 24px;
+}
+
+.copied {
+  composes: floatCopyBtnCopied from "@/styles/shared.module.css";
+}

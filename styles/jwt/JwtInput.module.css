@@ -63,3 +63,16 @@
 .errorMsg {
   composes: formError from "@/styles/shared.module.css";
 }
+
+.wrapper:hover .floatBtn {
+  opacity: 1;
+}
+
+.floatBtn {
+  composes: floatCopyBtn from "@/styles/shared.module.css";
+  opacity: 0;
+}
+
+.copied {
+  composes: floatCopyBtnCopied from "@/styles/shared.module.css";
+}
